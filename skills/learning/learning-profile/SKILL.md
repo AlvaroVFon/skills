@@ -2,6 +2,7 @@
 name: learning-profile
 description: "Trigger: learning profile, perfil de aprendizaje, learner profile, questionnaire, update profile. Build and update a structured learner profile."
 license: Apache-2.0
+disable-model-invocation: true
 metadata:
   author: AlvaroVFon
   version: "1.0"

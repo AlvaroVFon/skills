@@ -2,6 +2,7 @@
 name: mentor
 description: "Trigger: mentor, learning session, sesión de aprendizaje, teach me, study plan, design a lesson. Design and deliver profile-based sessions."
 license: Apache-2.0
+disable-model-invocation: true
 metadata:
   author: AlvaroVFon
   version: "1.0"
