@@ -68,12 +68,12 @@ See [skills/github/README.md](skills/github/README.md) for the full flow, the pl
 
 ### Learning
 
-| Skill                                                         | Command                                                | What it does                                                             |
-| ------------------------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------------------------ |
-| [learning-profile](skills/learning/learning-profile/SKILL.md) | `npx skills add AlvaroVFon/skills -s learning-profile` | Build and update the learner's structured profile.                       |
-| [mentor](skills/learning/mentor/SKILL.md)                     | `npx skills add AlvaroVFon/skills -s mentor`           | Design and deliver profile-based sessions (requires `learning-profile`). |
+| Skill                                                         | Command                                                | What it does                                                                       |
+| ------------------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------------------------------------- |
+| [learning-profile](skills/learning/learning-profile/SKILL.md) | `npx skills add AlvaroVFon/skills -s learning-profile` | Build and update the learner's structured profile.                                 |
+| [mentor](skills/learning/mentor/SKILL.md)                     | `npx skills add AlvaroVFon/skills -s mentor`           | Design and deliver visual, interactive HTML lessons (requires `learning-profile`). |
 
-`mentor` depends on `learning-profile`: it loads it to create the profile when none exists, and again after every session to update the profile from the logged evidence.
+`mentor` depends on `learning-profile`: it loads it to create the profile when none exists, and again after every session to update the profile from the logged evidence. Sessions are delivered as self-contained interactive HTML lessons that open offline in a browser, include a downloadable summary matched to the learner's modality, and are designed for non-technical learners.
 
 ## Usage
 

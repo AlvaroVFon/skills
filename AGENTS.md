@@ -68,10 +68,10 @@ Skills repository. Each skill is a directory under `skills/{category}/{name}/` c
 
 ### learning
 
-| Skill            | Path                                        | Purpose                                                              |
-| ---------------- | ------------------------------------------- | -------------------------------------------------------------------- |
-| learning-profile | `skills/learning/learning-profile/SKILL.md` | Build and update the learner's structured profile                    |
-| mentor           | `skills/learning/mentor/SKILL.md`           | Design/deliver profile-based sessions; depends on `learning-profile` |
+| Skill            | Path                                        | Purpose                                                                        |
+| ---------------- | ------------------------------------------- | ------------------------------------------------------------------------------ |
+| learning-profile | `skills/learning/learning-profile/SKILL.md` | Build and update the learner's structured profile                              |
+| mentor           | `skills/learning/mentor/SKILL.md`           | Design/deliver visual interactive HTML sessions; depends on `learning-profile` |
 
 ## Skill Dependencies
 
@@ -115,6 +115,7 @@ Contract for every validator: `--file`/`--body`/`--message` input (or stdin), ex
 - `tech-debt-scan`: `python3 skills/quality/tech-debt-scan/assets/reconcile.py --report <report.json>` then `python3 skills/quality/tech-debt-scan/assets/validate_report.py --file <report.json>`
 - `performance-scan`: `python3 skills/quality/performance-scan/assets/reconcile.py --report <report.json>` then `python3 skills/quality/performance-scan/assets/validate_report.py --file <report.json>`
 - `module-design`: `python3 skills/design/module-design/assets/reconcile.py --report <brief.json>` then `python3 skills/design/module-design/assets/validate_brief.py --file <brief.json>`
+- `mentor`: `python3 skills/learning/mentor/assets/validate_visual_lesson.py --file <lesson.html>`
 - `github-triage`: `python3 skills/github/github-triage/assets/validate_triage_report.py --file <report.md>`
 - `github-planner`: `python3 skills/github/github-planner/assets/validate_plan.py --file <plan.json>`
 - `github-define-issue`: `python3 skills/github/github-define-issue/assets/validate_issue_body.py --body <file> [--title "<title>"]`
