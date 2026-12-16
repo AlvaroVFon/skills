@@ -20,7 +20,8 @@ Both `mentor` and `learning-profile` share one base directory so they read the s
 ├── evidence/
 │   └── {YYYY-MM}.jsonl            # append-only, written by mentor
 └── sessions/
-    └── {YYYY-MM-DD}-{slug}.md     # written by mentor, from assets/session-plan-template.md
+    ├── {YYYY-MM-DD}-{slug}.md     # plan and record, from assets/session-plan-template.md
+    └── {YYYY-MM-DD}-{slug}.html   # self-contained interactive lesson, from assets/visual-lesson-template.html
 ```
 
 Create `evidence/` and `sessions/` when you first write to them.
@@ -48,7 +49,12 @@ it. If it is absent, load `learning-profile` to create it before designing anyth
 Append only; never edit, reorder, or delete a line. `learning-profile` owns the cursor that
 tracks which events it has folded.
 
-## Session file
+## Session files
 
-One file per session under `sessions/`, named `{YYYY-MM-DD}-{slug}.md`. It doubles as the plan
-(before) and the record (after); update its `status` and Record section after delivery.
+Each session uses one slug and two files under `sessions/`:
+
+- `{YYYY-MM-DD}-{slug}.md` — plan before delivery, record after; update its `status` and Record
+  section after delivery.
+- `{YYYY-MM-DD}-{slug}.html` — the learner-facing visual lesson. It must be self-contained,
+  work offline, pass `assets/validate_visual_lesson.py`, and follow `references/04-visual-lessons.md`.
+  Re-run the validator after any edit or regeneration.
